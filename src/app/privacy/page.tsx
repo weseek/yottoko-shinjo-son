@@ -35,8 +35,10 @@ export default function PrivacyPolicyPage() {
               本サービスは、利用者を識別するための個人情報（氏名、住所、メールアドレス、電話番号、生年月日、位置情報等）を、本ポリシーで明示する場合を除き取得しません。
             </li>
             <li>
-              本サービスは、アクセス解析、広告配信、ターゲティングを目的とした
-              Cookie、トラッキング ID、その他の追跡技術を使用しません。
+              本サービスは、広告配信およびターゲティングを目的とした
+              Cookie、トラッキング
+              ID、その他の追跡技術を使用しません。アクセス解析については第 7
+              条に定めます。
             </li>
             <li>
               当社は、利用者の情報を本ポリシーに定める利用目的の範囲外で利用しません。
@@ -145,15 +147,26 @@ export default function PrivacyPolicyPage() {
 
         <section className="mb-8">
           <h2 className="mb-3 text-xl font-bold">
-            第7条（Cookie およびその他の技術の利用）
+            第7条（Cookie およびアクセス解析ツールの利用）
           </h2>
           <ol className="list-decimal space-y-2 pl-6">
             <li>
-              本サービスは、利用者の行動を追跡する目的での Cookie
-              および類似技術、ならびにアクセス解析ツールを使用しません。
+              本サービスは、利用状況を把握して実証実験の効果を測り、本サービスを改善するために、アクセス解析ツール「Umami」を使用します。Umami
+              は当社が管理する環境で動かしており、Cookie を使用しません。
             </li>
             <li>
-              本サービスの動作に技術的に必要な範囲で Cookie
+              Umami で記録する情報は、閲覧したページの
+              URL（「?」以降の部分を除きます）、参照元のページ、ブラウザ・OS・端末の種類、画面の大きさ、言語、IP
+              アドレスから推定した国・地域、およびアクセス日時です。これらの情報を、利用者個人を特定する目的で利用することはありません。
+            </li>
+            <li>
+              Umami で記録した情報は、実証実験期間の終了後、第 10
+              条に従って削除します。
+            </li>
+            <li>
+              本サービスは、利用者の行動を追跡する目的での Cookie
+              および類似技術を使用しません。本サービスの動作に技術的に必要な範囲で
+              Cookie
               等を利用する場合がありますが、これらを利用者の識別や行動履歴の取得に用いることはありません。
             </li>
           </ol>
@@ -284,6 +297,11 @@ export default function PrivacyPolicyPage() {
             </div>
           </div>
         </section>
+
+        <p className="mt-12 text-right text-pretty">
+          改定日：YYYY年M月D日
+          <span className="inline-block">（効力発生日：YYYY年M月D日）</span>
+        </p>
       </div>
     </div>
   );
