@@ -301,8 +301,8 @@ export default function PrivacyPolicyPage() {
         <div className="mt-12 space-y-1 text-right text-pretty">
           <p>制定日：2026年6月23日</p>
           <p>
-            改定日：YYYY年M月D日
-            <span className="inline-block">（効力発生日：YYYY年M月D日）</span>
+            改定日：2026年12月10日
+            <span className="inline-block">（効力発生日：2026年12月17日）</span>
           </p>
         </div>
       </div>
