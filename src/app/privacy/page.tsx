@@ -37,8 +37,7 @@ export default function PrivacyPolicyPage() {
             <li>
               本サービスは、広告配信およびターゲティングを目的とした
               Cookie、トラッキング
-              ID、その他の追跡技術を使用しません。アクセス解析については第 7
-              条に定めます。
+              ID、その他の追跡技術を使用しません。アクセス解析については第7条に定めます。
             </li>
             <li>
               当社は、利用者の情報を本ポリシーに定める利用目的の範囲外で利用しません。
@@ -162,8 +161,8 @@ export default function PrivacyPolicyPage() {
               アドレスそのものは記録しません。これらの情報を、利用者個人を特定する目的で利用することはありません。
             </li>
             <li>
-              Umami で記録した情報は、実証実験期間の終了後、第 10
-              条に従って削除します。
+              Umami
+              で記録した情報は、実証実験期間の終了後、第10条に従って削除します。
             </li>
             <li>
               本サービスは、利用者の行動を追跡する目的での Cookie
@@ -300,10 +299,13 @@ export default function PrivacyPolicyPage() {
           </div>
         </section>
 
-        <p className="mt-12 text-right text-pretty">
-          改定日：YYYY年M月D日
-          <span className="inline-block">（効力発生日：YYYY年M月D日）</span>
-        </p>
+        <div className="mt-12 space-y-1 text-right text-pretty">
+          <p>制定日：2026年6月23日</p>
+          <p>
+            改定日：YYYY年M月D日
+            <span className="inline-block">（効力発生日：YYYY年M月D日）</span>
+          </p>
+        </div>
       </div>
     </div>
   );

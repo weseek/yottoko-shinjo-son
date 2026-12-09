@@ -30,7 +30,7 @@ export default function RootLayout({
         {/*
           Umami アクセス解析 (Cookieless)。env が両方揃う本番のみ出力。
           - data-exclude-search: URL と参照元の「?」以降を送らない
-          - data-before-send: /entries/ 配下を送らない（src/lib/umami.ts）
+          - data-before-send: /entries・/admin とその配下を送らない（src/lib/umami.ts）
           その関数は、計測タグより必ず先に定義されるよう、HTML に直接書いた
           インラインスクリプトで定義する（HTML の解析中に実行され、計測タグは
           hydration の後に読み込まれる）。next/script の beforeInteractive は
