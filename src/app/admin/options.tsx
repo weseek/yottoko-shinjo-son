@@ -43,6 +43,29 @@ export const options: NextAdminOptions = {
       toString: (activity) => `${activity.title}`,
       title: "交流",
       icon: "CalendarDaysIcon",
+      middlewares: {
+        edit: (updated, current) => {
+          // next-admin は変更したフィールドだけを送信する。
+          if (
+            updated.startDate === undefined &&
+            updated.endDate === undefined
+          ) {
+            return true;
+          }
+
+          const startDate = updated.startDate ?? current.startDate;
+          // undefined は未変更、null は終了日の明示的な削除。
+          const endDate =
+            updated.endDate === undefined ? current.endDate : updated.endDate;
+
+          if (endDate && endDate < startDate) {
+            throw new HookError(400, {
+              error: "終了日は開始日以降にしてください",
+            });
+          }
+          return true;
+        },
+      },
       aliases: {
         id: "ID",
         title: "タイトル",
